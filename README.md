@@ -1,12 +1,10 @@
-# OpsVault brand assets
+# Rackfield Notes
 
-Official artwork for OpsVault and its Linux and Proxmox resources.
+Artwork for the Rackfield Notes Linux and Proxmox field guides. The profile uses a field-notebook symbol with three server rack slots.
 
-| Artwork | PNG |
-| --- | --- |
-| OpsVault logo | [Logo](logo/opsvault-logo.png) |
-| Linux Server Health Checklist | [Cover](covers/linux-health-checklist-cover.png) |
-| Linux Server Toolkit | [Cover](covers/linux-server-toolkit-cover.png) |
-| Proxmox Homelab Starter Kit | [Cover](covers/proxmox-homelab-cover.png) |
-
-Use the square logo for the OpsVault profile and the landscape covers for their corresponding products. The terminal illustrations on the covers depict the topics in each resource. Preserve each image’s aspect ratio when resizing.
+| Artwork | PNG | Editable source |
+| --- | --- | --- |
+| Profile logo | [Square logo](logo/rackfield-notes-logo.png) | [SVG](source/rackfield-notes-logo.svg) |
+| Linux Server Health Checklist | [Cover](covers/linux-health-checklist-cover.png) | [SVG](source/linux-health-checklist-cover.svg) |
+| Linux Server Toolkit | [Cover](covers/linux-server-toolkit-cover.png) | [SVG](source/linux-server-toolkit-cover.svg) |
+| Proxmox Homelab Starter Kit | [Cover](covers/proxmox-homelab-cover.png) | [SVG](source/proxmox-homelab-cover.svg) |
